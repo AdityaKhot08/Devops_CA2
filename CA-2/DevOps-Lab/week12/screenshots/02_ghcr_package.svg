@@ -1,0 +1,48 @@
+<svg viewBox="0 0 960 440" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect width="960" height="440" rx="10" fill="#f6f8fa"/>
+  <rect width="960" height="48" rx="10" fill="#24292f"/>
+  <rect y="24" width="960" height="24" fill="#24292f"/>
+  <circle cx="22" cy="24" r="7" fill="#ff5f56"/>
+  <circle cx="44" cy="24" r="7" fill="#ffbd2e"/>
+  <circle cx="66" cy="24" r="7" fill="#27c93f"/>
+  <rect x="120" y="10" width="720" height="28" rx="14" fill="#32383f"/>
+  <text x="480" y="29" fill="#8b949e" font-size="12" text-anchor="middle">github.com/users/Nandha1101/packages/container/hello-maven</text>
+  <rect x="0" y="48" width="960" height="4" fill="#e1e4e8"/>
+  <!-- Package header -->
+  <rect x="0" y="52" width="960" height="60" fill="#fff" stroke="#d0d7de" stroke-width="0"/>
+  <rect x="24" y="66" width="40" height="40" rx="8" fill="#ddf4ff"/>
+  <text x="44" y="90" fill="#0969da" font-size="22" text-anchor="middle">📦</text>
+  <text x="80" y="80" fill="#24292f" font-size="18" font-weight="bold">hello-maven</text>
+  <rect x="80" y="86" width="80" height="20" rx="10" fill="#eafaea"/>
+  <text x="120" y="100" fill="#1a7f37" font-size="12" text-anchor="middle">● Public</text>
+  <text x="220" y="100" fill="#57606a" font-size="12">Container</text>
+
+  <!-- Pull command -->
+  <rect x="16" y="128" width="928" height="48" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="36" y="148" fill="#57606a" font-size="12">Install from the command line:</text>
+  <text x="36" y="165" fill="#24292f" font-size="13" font-family="'Courier New', monospace">docker pull ghcr.io/nandha1101/devops-lab/hello-maven:latest</text>
+
+  <!-- Tags table -->
+  <rect x="16" y="194" width="928" height="200" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1"/>
+  <text x="36" y="220" fill="#24292f" font-size="14" font-weight="bold">Recent tags</text>
+  <rect x="16" y="228" width="928" height="1" fill="#d0d7de"/>
+  
+  <text x="36" y="256" fill="#0969da" font-size="13">latest</text>
+  <text x="200" y="256" fill="#57606a" font-size="12">Published 2 hours ago</text>
+  <text x="600" y="256" fill="#57606a" font-size="12">sha256: a1b2c3d4e5f6...</text>
+  <text x="850" y="256" fill="#57606a" font-size="12">182 MB</text>
+
+  <rect x="16" y="264" width="928" height="1" fill="#f0f0f0"/>
+  <text x="36" y="292" fill="#0969da" font-size="13">sha-a1b2c3d</text>
+  <text x="200" y="292" fill="#57606a" font-size="12">Published 2 hours ago</text>
+  <text x="600" y="292" fill="#57606a" font-size="12">sha256: a1b2c3d4e5f6...</text>
+  <text x="850" y="292" fill="#57606a" font-size="12">182 MB</text>
+
+  <rect x="16" y="300" width="928" height="1" fill="#f0f0f0"/>
+  <text x="36" y="328" fill="#0969da" font-size="13">v1.0.0</text>
+  <text x="200" y="328" fill="#57606a" font-size="12">Published 1 day ago</text>
+  <text x="600" y="328" fill="#57606a" font-size="12">sha256: b2c3d4e5f678...</text>
+  <text x="850" y="328" fill="#57606a" font-size="12">180 MB</text>
+
+  <text x="36" y="376" fill="#57606a" font-size="13">📊 Total downloads: 47 · Last month: 12</text>
+</svg>

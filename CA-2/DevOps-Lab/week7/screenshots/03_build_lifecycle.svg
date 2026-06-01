@@ -1,0 +1,35 @@
+<svg viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg" font-family="'Courier New', monospace">
+  <rect width="900" height="520" rx="10" fill="#1e1e1e"/>
+  <rect width="900" height="36" rx="10" fill="#2d2d2d"/>
+  <rect y="18" width="900" height="18" fill="#2d2d2d"/>
+  <circle cx="20" cy="18" r="7" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="7" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="7" fill="#27c93f"/>
+  <text x="450" y="23" fill="#888" font-size="13" text-anchor="middle">Terminal — Maven Build</text>
+
+  <text x="20" y="66" fill="#27c93f" font-size="14">nandha@devops-lab:~/hello-maven$</text>
+  <text x="250" y="66" fill="#e0e0e0" font-size="14"> mvn package</text>
+
+  <text x="20" y="92" fill="#569cd6" font-size="13">[INFO] Scanning for projects...</text>
+  <text x="20" y="110" fill="#569cd6" font-size="13">[INFO]</text>
+  <text x="20" y="128" fill="#569cd6" font-size="13">[INFO] ----------------&lt; com.devopslab:hello-maven &gt;-----------------</text>
+  <text x="20" y="146" fill="#569cd6" font-size="13">[INFO] Building hello-maven 1.0-SNAPSHOT</text>
+  <text x="20" y="164" fill="#569cd6" font-size="13">[INFO] --------------------------------[ jar ]---------------------------------</text>
+  <text x="20" y="190" fill="#569cd6" font-size="13">[INFO] --- maven-resources-plugin:3.3.1:resources --- [process-resources]</text>
+  <text x="20" y="208" fill="#569cd6" font-size="13">[INFO] --- maven-compiler-plugin:3.11.0:compile --- [compile]</text>
+  <text x="20" y="226" fill="#4ec9b0" font-size="13">[INFO] Compiling 1 source file with javac [debug release 17] to target/classes</text>
+  <text x="20" y="252" fill="#569cd6" font-size="13">[INFO] --- maven-surefire-plugin:3.1.2:test --- [test]</text>
+  <text x="20" y="270" fill="#e0e0e0" font-size="13">Running com.devopslab.AppTest</text>
+  <text x="20" y="288" fill="#27c93f" font-size="13">Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 s</text>
+  <text x="20" y="314" fill="#569cd6" font-size="13">[INFO] --- maven-jar-plugin:3.3.0:jar --- [package]</text>
+  <text x="20" y="332" fill="#4ec9b0" font-size="13">[INFO] Building jar: /home/nandha/hello-maven/target/hello-maven-1.0-SNAPSHOT.jar</text>
+  <text x="20" y="358" fill="#569cd6" font-size="13">[INFO] -----------------------------------------------------------------------</text>
+  <text x="20" y="376" fill="#27c93f" font-size="14">[INFO] BUILD SUCCESS</text>
+  <text x="20" y="394" fill="#569cd6" font-size="13">[INFO] -----------------------------------------------------------------------</text>
+  <text x="20" y="412" fill="#569cd6" font-size="13">[INFO] Total time:  3.421 s</text>
+  <text x="20" y="430" fill="#569cd6" font-size="13">[INFO] Finished at: 2025-08-14T10:23:41+05:30</text>
+  <text x="20" y="448" fill="#569cd6" font-size="13">[INFO] -----------------------------------------------------------------------</text>
+
+  <text x="20" y="484" fill="#27c93f" font-size="14">nandha@devops-lab:~/hello-maven$</text>
+  <text x="250" y="484" fill="#888" font-size="14"> _</text>
+</svg>

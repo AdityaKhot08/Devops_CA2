@@ -1,0 +1,59 @@
+<svg viewBox="0 0 960 520" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect width="960" height="520" fill="#f4f4f4"/>
+  <rect width="960" height="48" rx="10" fill="#24292f"/>
+  <rect y="24" width="960" height="24" fill="#24292f"/>
+  <circle cx="22" cy="24" r="7" fill="#ff5f56"/>
+  <circle cx="44" cy="24" r="7" fill="#ffbd2e"/>
+  <circle cx="66" cy="24" r="7" fill="#27c93f"/>
+  <rect x="120" y="10" width="720" height="28" rx="14" fill="#32383f"/>
+  <text x="480" y="29" fill="#8b949e" font-size="12" text-anchor="middle">localhost:8080/job/hello-pipeline/15/</text>
+  <rect x="0" y="52" width="960" height="40" fill="#335061"/>
+  <text x="24" y="77" fill="white" font-size="16" font-weight="bold">Jenkins</text>
+  <text x="200" y="76" fill="#aac5d0" font-size="13">hello-pipeline » #15</text>
+
+  <!-- Stage view -->
+  <rect x="10" y="100" width="940" height="160" rx="6" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="30" y="124" fill="#335061" font-size="14" font-weight="bold">Stage View</text>
+
+  <!-- Stage boxes -->
+  <!-- Checkout -->
+  <rect x="30" y="136" width="130" height="80" rx="4" fill="#78c93f"/>
+  <text x="95" y="172" fill="white" font-size="12" font-weight="bold" text-anchor="middle">Checkout</text>
+  <text x="95" y="192" fill="white" font-size="11" text-anchor="middle">4s</text>
+  <!-- Build -->
+  <rect x="175" y="136" width="130" height="80" rx="4" fill="#78c93f"/>
+  <text x="240" y="172" fill="white" font-size="12" font-weight="bold" text-anchor="middle">Build</text>
+  <text x="240" y="192" fill="white" font-size="11" text-anchor="middle">28s</text>
+  <!-- Test -->
+  <rect x="320" y="136" width="130" height="80" rx="4" fill="#78c93f"/>
+  <text x="385" y="172" fill="white" font-size="12" font-weight="bold" text-anchor="middle">Test</text>
+  <text x="385" y="192" fill="white" font-size="11" text-anchor="middle">52s</text>
+  <!-- Package -->
+  <rect x="465" y="136" width="130" height="80" rx="4" fill="#78c93f"/>
+  <text x="530" y="172" fill="white" font-size="12" font-weight="bold" text-anchor="middle">Package</text>
+  <text x="530" y="192" fill="white" font-size="11" text-anchor="middle">15s</text>
+  <!-- Docker -->
+  <rect x="610" y="136" width="130" height="80" rx="4" fill="#78c93f"/>
+  <text x="675" y="172" fill="white" font-size="12" font-weight="bold" text-anchor="middle">Docker Build</text>
+  <text x="675" y="192" fill="white" font-size="11" text-anchor="middle">1m 02s</text>
+  <!-- Deploy -->
+  <rect x="755" y="136" width="130" height="80" rx="4" fill="#78c93f"/>
+  <text x="820" y="172" fill="white" font-size="12" font-weight="bold" text-anchor="middle">Deploy</text>
+  <text x="820" y="192" fill="white" font-size="11" text-anchor="middle">23s</text>
+
+  <!-- Build summary -->
+  <rect x="10" y="272" width="940" height="100" rx="6" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+  <rect x="10" y="272" width="6" height="100" rx="3" fill="#1a7f37"/>
+  <text x="32" y="300" fill="#24292f" font-size="14" font-weight="bold">#15 — Build Successful</text>
+  <text x="32" y="322" fill="#57606a" font-size="13">Started by GitHub push — commit a1b2c3d4 — nandha1101</text>
+  <text x="32" y="344" fill="#57606a" font-size="13">Duration: 2m 24s  ·  Branch: main  ·  Workspace cleaned</text>
+  <text x="32" y="364" fill="#57606a" font-size="13">Artifacts: hello-maven-1.0-SNAPSHOT.jar (3.2 KB)</text>
+
+  <!-- Test results -->
+  <rect x="10" y="384" width="940" height="80" rx="6" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="30" y="408" fill="#24292f" font-size="14" font-weight="bold">Test Results</text>
+  <text x="30" y="434" fill="#1a7f37" font-size="14">✓ 5 tests passed  ·  0 failures  ·  0 errors  ·  Duration: 0.38s</text>
+  <text x="30" y="452" fill="#57606a" font-size="12">com.devopslab.AppTest — 5 tests passed</text>
+
+  <text x="480" y="510" fill="#888" font-size="12" text-anchor="middle">Build #15 of hello-pipeline — 2 hours ago</text>
+</svg>

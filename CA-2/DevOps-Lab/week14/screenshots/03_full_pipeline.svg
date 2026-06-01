@@ -1,0 +1,85 @@
+<svg viewBox="0 0 960 520" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect width="960" height="520" fill="#f4f4f4"/>
+  <rect width="960" height="48" rx="10" fill="#24292f"/>
+  <rect y="24" width="960" height="24" fill="#24292f"/>
+  <circle cx="22" cy="24" r="7" fill="#ff5f56"/>
+  <circle cx="44" cy="24" r="7" fill="#ffbd2e"/>
+  <circle cx="66" cy="24" r="7" fill="#27c93f"/>
+  <rect x="120" y="10" width="720" height="28" rx="14" fill="#32383f"/>
+  <text x="480" y="29" fill="#8b949e" font-size="12" text-anchor="middle">localhost:8080/job/hello-pipeline/</text>
+  <rect x="0" y="52" width="960" height="40" fill="#335061"/>
+  <text x="24" y="77" fill="white" font-size="16" font-weight="bold">Jenkins</text>
+  <text x="200" y="76" fill="#aac5d0" font-size="13">hello-pipeline — Build History</text>
+
+  <!-- Stage view header -->
+  <rect x="10" y="100" width="940" height="30" rx="4" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="30" y="120" fill="#335061" font-size="13" font-weight="bold">Stage View — Last 5 Builds</text>
+
+  <!-- Column headers -->
+  <rect x="10" y="130" width="940" height="28" fill="#e8eef2"/>
+  <text x="30" y="149" fill="#335061" font-size="11">#</text>
+  <text x="100" y="149" fill="#335061" font-size="11">Checkout</text>
+  <text x="200" y="149" fill="#335061" font-size="11">Build</text>
+  <text x="310" y="149" fill="#335061" font-size="11">Test</text>
+  <text x="420" y="149" fill="#335061" font-size="11">Package</text>
+  <text x="540" y="149" fill="#335061" font-size="11">Docker Build</text>
+  <text x="670" y="149" fill="#335061" font-size="11">Docker Push</text>
+  <text x="790" y="149" fill="#335061" font-size="11">Deploy</text>
+  <text x="890" y="149" fill="#335061" font-size="11">Time</text>
+
+  <!-- Build rows -->
+  <!-- Build 15 - all green -->
+  <text x="30" y="177" fill="#0969da" font-size="12">#15</text>
+  <rect x="88" y="162" width="90" height="24" rx="3" fill="#78c93f"/><text x="133" y="178" fill="white" font-size="10" text-anchor="middle">4s</text>
+  <rect x="194" y="162" width="90" height="24" rx="3" fill="#78c93f"/><text x="239" y="178" fill="white" font-size="10" text-anchor="middle">28s</text>
+  <rect x="300" y="162" width="90" height="24" rx="3" fill="#78c93f"/><text x="345" y="178" fill="white" font-size="10" text-anchor="middle">52s</text>
+  <rect x="410" y="162" width="90" height="24" rx="3" fill="#78c93f"/><text x="455" y="178" fill="white" font-size="10" text-anchor="middle">15s</text>
+  <rect x="524" y="162" width="110" height="24" rx="3" fill="#78c93f"/><text x="579" y="178" fill="white" font-size="10" text-anchor="middle">1m02s</text>
+  <rect x="654" y="162" width="100" height="24" rx="3" fill="#78c93f"/><text x="704" y="178" fill="white" font-size="10" text-anchor="middle">18s</text>
+  <rect x="774" y="162" width="90" height="24" rx="3" fill="#78c93f"/><text x="819" y="178" fill="white" font-size="10" text-anchor="middle">23s</text>
+  <text x="890" y="178" fill="#57606a" font-size="11">2m24s</text>
+
+  <!-- Build 14 - all green -->
+  <text x="30" y="213" fill="#0969da" font-size="12">#14</text>
+  <rect x="88" y="198" width="90" height="24" rx="3" fill="#78c93f"/><text x="133" y="214" fill="white" font-size="10" text-anchor="middle">3s</text>
+  <rect x="194" y="198" width="90" height="24" rx="3" fill="#78c93f"/><text x="239" y="214" fill="white" font-size="10" text-anchor="middle">31s</text>
+  <rect x="300" y="198" width="90" height="24" rx="3" fill="#78c93f"/><text x="345" y="214" fill="white" font-size="10" text-anchor="middle">48s</text>
+  <rect x="410" y="198" width="90" height="24" rx="3" fill="#78c93f"/><text x="455" y="214" fill="white" font-size="10" text-anchor="middle">14s</text>
+  <rect x="524" y="198" width="110" height="24" rx="3" fill="#78c93f"/><text x="579" y="214" fill="white" font-size="10" text-anchor="middle">58s</text>
+  <rect x="654" y="198" width="100" height="24" rx="3" fill="#78c93f"/><text x="704" y="214" fill="white" font-size="10" text-anchor="middle">21s</text>
+  <rect x="774" y="198" width="90" height="24" rx="3" fill="#78c93f"/><text x="819" y="214" fill="white" font-size="10" text-anchor="middle">25s</text>
+  <text x="890" y="214" fill="#57606a" font-size="11">2m20s</text>
+
+  <!-- Build 13 - failed at test -->
+  <text x="30" y="249" fill="#0969da" font-size="12">#13</text>
+  <rect x="88" y="234" width="90" height="24" rx="3" fill="#78c93f"/><text x="133" y="250" fill="white" font-size="10" text-anchor="middle">4s</text>
+  <rect x="194" y="234" width="90" height="24" rx="3" fill="#78c93f"/><text x="239" y="250" fill="white" font-size="10" text-anchor="middle">29s</text>
+  <rect x="300" y="234" width="90" height="24" rx="3" fill="#c0392b"/><text x="345" y="250" fill="white" font-size="10" text-anchor="middle">FAILED</text>
+  <rect x="410" y="234" width="90" height="24" rx="3" fill="#bdc3c7"/><text x="455" y="250" fill="white" font-size="10" text-anchor="middle">—</text>
+  <rect x="524" y="234" width="110" height="24" rx="3" fill="#bdc3c7"/><text x="579" y="250" fill="white" font-size="10" text-anchor="middle">—</text>
+  <rect x="654" y="234" width="100" height="24" rx="3" fill="#bdc3c7"/><text x="704" y="250" fill="white" font-size="10" text-anchor="middle">—</text>
+  <rect x="774" y="234" width="90" height="24" rx="3" fill="#bdc3c7"/><text x="819" y="250" fill="white" font-size="10" text-anchor="middle">—</text>
+  <text x="890" y="250" fill="#c0392b" font-size="11">1m02s</text>
+
+  <!-- Trend graph area -->
+  <rect x="10" y="310" width="460" height="130" rx="6" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="30" y="334" fill="#335061" font-size="13" font-weight="bold">Build Duration Trend</text>
+  <polyline points="40,420 120,415 200,418 280,410 360,408 440,405" fill="none" stroke="#78c93f" stroke-width="2"/>
+  <text x="30" y="432" fill="#888" font-size="10">Build #11</text>
+  <text x="420" y="432" fill="#888" font-size="10">#15</text>
+  <text x="240" y="450" fill="#57606a" font-size="11" text-anchor="middle">Build time improving with caching</text>
+
+  <!-- Test results -->
+  <rect x="490" y="310" width="460" height="130" rx="6" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="510" y="334" fill="#335061" font-size="13" font-weight="bold">Test Results — Build #15</text>
+  <text x="510" y="362" fill="#1a7f37" font-size="14">✓ 5 tests passed</text>
+  <text x="510" y="384" fill="#57606a" font-size="12">0 failures · 0 errors · 0 skipped</text>
+  <text x="510" y="404" fill="#57606a" font-size="12">Duration: 0.412s</text>
+  <rect x="510" y="416" width="410" height="14" rx="7" fill="#e1e4e8"/>
+  <rect x="510" y="416" width="410" height="14" rx="7" fill="#1a7f37"/>
+
+  <!-- Footer -->
+  <rect x="10" y="456" width="940" height="50" rx="6" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="30" y="480" fill="#24292f" font-size="13" font-weight="bold">🎉 Full CI/CD Pipeline Operational</text>
+  <text x="30" y="498" fill="#57606a" font-size="12">Code → Build → Test → Package → Docker → Push → Deploy · Avg: 2m 22s</text>
+</svg>

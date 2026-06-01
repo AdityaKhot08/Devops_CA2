@@ -1,0 +1,28 @@
+<svg viewBox="0 0 900 420" xmlns="http://www.w3.org/2000/svg" font-family="'Courier New', monospace">
+  <rect width="900" height="420" rx="10" fill="#1e1e1e"/>
+  <rect width="900" height="36" rx="10" fill="#2d2d2d"/>
+  <rect y="18" width="900" height="18" fill="#2d2d2d"/>
+  <circle cx="20" cy="18" r="7" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="7" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="7" fill="#27c93f"/>
+  <text x="450" y="23" fill="#888" font-size="13" text-anchor="middle">Terminal — Maven Wrapper</text>
+  <text x="20" y="66" fill="#27c93f" font-size="14">nandha@devops-lab:~/hello-maven$</text>
+  <text x="250" y="66" fill="#e0e0e0" font-size="14"> mvn wrapper:wrapper -Dmaven=3.9.6</text>
+  <text x="20" y="90" fill="#27c93f" font-size="13">[INFO] BUILD SUCCESS</text>
+  <text x="20" y="120" fill="#27c93f" font-size="14">nandha@devops-lab:~/hello-maven$</text>
+  <text x="250" y="120" fill="#e0e0e0" font-size="14"> ls -la</text>
+  <text x="20" y="146" fill="#569cd6" font-size="14">drwxr-xr-x .mvn/</text>
+  <text x="20" y="166" fill="#4ec9b0" font-size="14">-rwxr-xr-x mvnw</text>
+  <text x="20" y="186" fill="#4ec9b0" font-size="14">-rw-r--r-- mvnw.cmd</text>
+  <text x="20" y="206" fill="#e0e0e0" font-size="14">-rw-r--r-- pom.xml</text>
+  <text x="20" y="238" fill="#27c93f" font-size="14">nandha@devops-lab:~/hello-maven$</text>
+  <text x="250" y="238" fill="#e0e0e0" font-size="14"> ./mvnw --version</text>
+  <text x="20" y="264" fill="#e0e0e0" font-size="14">Apache Maven 3.9.6 (bc0240f3c744dd6b6ec2920b3cd08dcc295161ae)</text>
+  <text x="20" y="284" fill="#e0e0e0" font-size="14">Maven home: /home/nandha/.m2/wrapper/dists/apache-maven-3.9.6/maven</text>
+  <text x="20" y="304" fill="#e0e0e0" font-size="14">Java version: 17.0.9, vendor: Eclipse Adoptium</text>
+  <text x="20" y="340" fill="#27c93f" font-size="14">nandha@devops-lab:~/hello-maven$</text>
+  <text x="250" y="340" fill="#e0e0e0" font-size="14"> ./mvnw clean package</text>
+  <text x="20" y="366" fill="#27c93f" font-size="13">[INFO] BUILD SUCCESS — using wrapper Maven 3.9.6</text>
+  <text x="20" y="396" fill="#27c93f" font-size="14">nandha@devops-lab:~/hello-maven$</text>
+  <text x="250" y="396" fill="#888" font-size="14"> _</text>
+</svg>

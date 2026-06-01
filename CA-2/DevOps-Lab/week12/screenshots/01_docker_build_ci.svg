@@ -1,0 +1,28 @@
+<svg viewBox="0 0 960 480" xmlns="http://www.w3.org/2000/svg" font-family="'Courier New', monospace">
+  <rect width="960" height="480" rx="10" fill="#1e1e1e"/>
+  <rect width="960" height="36" rx="10" fill="#2d2d2d"/>
+  <rect y="18" width="960" height="18" fill="#2d2d2d"/>
+  <circle cx="20" cy="18" r="7" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="7" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="7" fill="#27c93f"/>
+  <text x="480" y="23" fill="#888" font-size="13" text-anchor="middle">GitHub Actions — Build and push step</text>
+  <text x="20" y="62" fill="#888" font-size="13">Run docker/build-push-action@v5</text>
+  <text x="20" y="86" fill="#4ec9b0" font-size="13">#1 [internal] load build definition from Dockerfile</text>
+  <text x="20" y="106" fill="#4ec9b0" font-size="13">#1 transferring dockerfile: 892B done</text>
+  <text x="20" y="130" fill="#9cdcfe" font-size="13">#2 [internal] load .dockerignore</text>
+  <text x="20" y="150" fill="#9cdcfe" font-size="13">#3 [internal] load metadata for eclipse-temurin:17-jre-alpine</text>
+  <text x="20" y="170" fill="#9cdcfe" font-size="13">#4 [builder 1/4] FROM maven:3.9.6-eclipse-temurin-17 CACHED</text>
+  <text x="20" y="190" fill="#9cdcfe" font-size="13">#5 [builder 2/4] COPY pom.xml . CACHED</text>
+  <text x="20" y="210" fill="#9cdcfe" font-size="13">#6 [builder 3/4] RUN mvn dependency:go-offline CACHED</text>
+  <text x="20" y="230" fill="#4ec9b0" font-size="13">#7 [builder 4/4] RUN mvn package -DskipTests</text>
+  <text x="20" y="250" fill="#4ec9b0" font-size="13">#7 36.2s done</text>
+  <text x="20" y="274" fill="#9cdcfe" font-size="13">#8 [runtime 1/3] COPY --from=builder /build/target/*.jar app.jar</text>
+  <text x="20" y="294" fill="#27c93f" font-size="13">#9 exporting to image</text>
+  <text x="20" y="314" fill="#27c93f" font-size="13">#9 pushing layers</text>
+  <text x="20" y="334" fill="#27c93f" font-size="13">#9 pushing manifest for ghcr.io/nandha1101/devops-lab/hello-maven:latest@sha256:a1b2c3...</text>
+  <text x="20" y="362" fill="#27c93f" font-size="14">Build and push completed successfully!</text>
+  <text x="20" y="384" fill="#4ec9b0" font-size="13">Tags: nandha1101/hello-maven:latest, nandha1101/hello-maven:sha-a1b2c3d</text>
+  <text x="20" y="404" fill="#4ec9b0" font-size="13">     ghcr.io/nandha1101/devops-lab/hello-maven:latest</text>
+  <text x="20" y="432" fill="#569cd6" font-size="13">Platforms: linux/amd64, linux/arm64</text>
+  <text x="20" y="460" fill="#57606a" font-size="12">Step duration: 1m 24s (cache used for dependencies)</text>
+</svg>

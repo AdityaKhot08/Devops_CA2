@@ -1,0 +1,68 @@
+<svg viewBox="0 0 960 580" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <!-- Browser -->
+  <rect width="960" height="580" fill="#f4f4f4"/>
+  <rect width="960" height="48" rx="10" fill="#24292f"/>
+  <rect y="24" width="960" height="24" fill="#24292f"/>
+  <circle cx="22" cy="24" r="7" fill="#ff5f56"/>
+  <circle cx="44" cy="24" r="7" fill="#ffbd2e"/>
+  <circle cx="66" cy="24" r="7" fill="#27c93f"/>
+  <rect x="120" y="10" width="720" height="28" rx="14" fill="#32383f"/>
+  <text x="480" y="29" fill="#8b949e" font-size="12" text-anchor="middle">localhost:8080</text>
+  <!-- Jenkins top nav -->
+  <rect x="0" y="52" width="960" height="50" fill="#335061"/>
+  <text x="24" y="82" fill="white" font-size="18" font-weight="bold">Jenkins</text>
+  <text x="200" y="80" fill="#aac5d0" font-size="13">Dashboard</text>
+  <text x="290" y="80" fill="#aac5d0" font-size="13">New Item</text>
+  <text x="380" y="80" fill="#aac5d0" font-size="13">People</text>
+  <text x="460" y="80" fill="#aac5d0" font-size="13">Build History</text>
+  <text x="870" y="80" fill="#aac5d0" font-size="13">admin ▾</text>
+  <!-- Left panel -->
+  <rect x="0" y="102" width="200" height="478" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="16" y="126" fill="#335061" font-size="13" font-weight="bold">Build Queue</text>
+  <text x="16" y="148" fill="#888" font-size="12">No builds in queue.</text>
+  <text x="16" y="186" fill="#335061" font-size="13" font-weight="bold">Build Executor</text>
+  <text x="16" y="208" fill="#888" font-size="12">1  Idle</text>
+  <text x="16" y="224" fill="#888" font-size="12">2  Idle</text>
+  <!-- Main content -->
+  <rect x="200" y="102" width="760" height="478" fill="#fafafa"/>
+  <text x="220" y="130" fill="#24292f" font-size="16" font-weight="bold">Welcome to Jenkins!</text>
+  <!-- Projects table -->
+  <rect x="210" y="148" width="730" height="300" rx="4" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+  <!-- Table header -->
+  <rect x="210" y="148" width="730" height="32" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="250" y="168" fill="#24292f" font-size="12" font-weight="bold">Name</text>
+  <text x="500" y="168" fill="#24292f" font-size="12" font-weight="bold">Last Success</text>
+  <text x="640" y="168" fill="#24292f" font-size="12" font-weight="bold">Last Failure</text>
+  <text x="780" y="168" fill="#24292f" font-size="12" font-weight="bold">Last Duration</text>
+  <!-- Row 1 -->
+  <circle cx="228" cy="200" r="8" fill="#1a7f37"/>
+  <text x="250" y="205" fill="#0969da" font-size="13">hello-pipeline</text>
+  <text x="500" y="205" fill="#57606a" font-size="12">10 min ago</text>
+  <text x="640" y="205" fill="#57606a" font-size="12">3 hrs ago</text>
+  <text x="780" y="205" fill="#57606a" font-size="12">2m 18s</text>
+  <rect x="210" y="213" width="730" height="1" fill="#f0f0f0"/>
+  <!-- Row 2 -->
+  <circle cx="228" cy="240" r="8" fill="#1a7f37"/>
+  <text x="250" y="245" fill="#0969da" font-size="13">hello-freestyle</text>
+  <text x="500" y="245" fill="#57606a" font-size="12">1 hr ago</text>
+  <text x="640" y="245" fill="#57606a" font-size="12">N/A</text>
+  <text x="780" y="245" fill="#57606a" font-size="12">12s</text>
+  <rect x="210" y="253" width="730" height="1" fill="#f0f0f0"/>
+  <!-- Row 3 -->
+  <circle cx="228" cy="280" r="8" fill="#1a7f37"/>
+  <text x="250" y="285" fill="#0969da" font-size="13">devops-lab-multibranch</text>
+  <text x="500" y="285" fill="#57606a" font-size="12">30 min ago</text>
+  <text x="640" y="285" fill="#57606a" font-size="12">Yesterday</text>
+  <text x="780" y="285" fill="#57606a" font-size="12">3m 42s</text>
+  <rect x="210" y="293" width="730" height="1" fill="#f0f0f0"/>
+  <!-- Row 4 -->
+  <circle cx="228" cy="320" r="8" fill="#cf222e"/>
+  <text x="250" y="325" fill="#0969da" font-size="13">docker-build-job</text>
+  <text x="500" y="325" fill="#57606a" font-size="12">Yesterday</text>
+  <text x="640" y="325" fill="#cf222e" font-size="12">2 hrs ago</text>
+  <text x="780" y="325" fill="#57606a" font-size="12">1m 05s</text>
+
+  <!-- System stats -->
+  <rect x="210" y="465" width="730" height="50" rx="4" fill="#e8f4fd" stroke="#c5e1f0" stroke-width="1"/>
+  <text x="230" y="490" fill="#0969da" font-size="13">Jenkins 2.440.3 LTS  ·  4 jobs  ·  3 agents online  ·  JVM: OpenJDK 17.0.9  ·  Master: ubuntu-22.04</text>
+</svg>

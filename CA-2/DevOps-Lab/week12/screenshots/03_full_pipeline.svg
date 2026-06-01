@@ -1,0 +1,74 @@
+<svg viewBox="0 0 960 520" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect width="960" height="520" rx="10" fill="#f6f8fa"/>
+  <rect width="960" height="48" rx="10" fill="#24292f"/>
+  <rect y="24" width="960" height="24" fill="#24292f"/>
+  <circle cx="22" cy="24" r="7" fill="#ff5f56"/>
+  <circle cx="44" cy="24" r="7" fill="#ffbd2e"/>
+  <circle cx="66" cy="24" r="7" fill="#27c93f"/>
+  <rect x="120" y="10" width="720" height="28" rx="14" fill="#32383f"/>
+  <text x="480" y="29" fill="#8b949e" font-size="12" text-anchor="middle">github.com/Nandha1101/DevOps-Lab/actions</text>
+  <rect x="0" y="48" width="960" height="4" fill="#e1e4e8"/>
+  <text x="24" y="86" fill="#24292f" font-size="18" font-weight="bold">All Workflows</text>
+  <!-- Workflow runs table -->
+  <rect x="16" y="100" width="928" height="380" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1"/>
+  <!-- Header -->
+  <rect x="16" y="100" width="928" height="36" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="66" y="122" fill="#57606a" font-size="12" font-weight="bold">WORKFLOW RUN</text>
+  <text x="550" y="122" fill="#57606a" font-size="12" font-weight="bold">STATUS</text>
+  <text x="700" y="122" fill="#57606a" font-size="12" font-weight="bold">DURATION</text>
+  <text x="850" y="122" fill="#57606a" font-size="12" font-weight="bold">TRIGGERED</text>
+  <!-- Run 1 -->
+  <rect x="16" y="136" width="928" height="56" fill="#fff"/>
+  <circle cx="46" cy="164" r="12" fill="#1a7f37"/>
+  <text x="46" y="169" fill="#fff" font-size="12" text-anchor="middle">✓</text>
+  <text x="72" y="158" fill="#0969da" font-size="14">Docker CI/CD</text>
+  <text x="72" y="178" fill="#57606a" font-size="12">feat: add multi-stage Dockerfile · nandha1101 · main</text>
+  <text x="550" y="164" fill="#1a7f37" font-size="13">✓ Success</text>
+  <text x="700" y="164" fill="#57606a" font-size="13">3m 42s</text>
+  <text x="850" y="164" fill="#57606a" font-size="12">10 min ago</text>
+  <rect x="16" y="192" width="928" height="1" fill="#f0f0f0"/>
+  <!-- Run 2 -->
+  <rect x="16" y="193" width="928" height="56" fill="#fff"/>
+  <circle cx="46" cy="221" r="12" fill="#1a7f37"/>
+  <text x="46" y="226" fill="#fff" font-size="12" text-anchor="middle">✓</text>
+  <text x="72" y="215" fill="#0969da" font-size="14">Java CI with Maven</text>
+  <text x="72" y="235" fill="#57606a" font-size="12">feat: add multi-stage Dockerfile · nandha1101 · main</text>
+  <text x="550" y="221" fill="#1a7f37" font-size="13">✓ Success</text>
+  <text x="700" y="221" fill="#57606a" font-size="13">2m 18s</text>
+  <text x="850" y="221" fill="#57606a" font-size="12">10 min ago</text>
+  <rect x="16" y="249" width="928" height="1" fill="#f0f0f0"/>
+  <!-- Run 3 -->
+  <rect x="16" y="250" width="928" height="56" fill="#fff"/>
+  <circle cx="46" cy="278" r="12" fill="#1a7f37"/>
+  <text x="46" y="283" fill="#fff" font-size="12" text-anchor="middle">✓</text>
+  <text x="72" y="272" fill="#0969da" font-size="14">Matrix CI — Java 11, 17, 21</text>
+  <text x="72" y="292" fill="#57606a" font-size="12">fix: add missing test dependency · nandha1101 · main</text>
+  <text x="550" y="278" fill="#1a7f37" font-size="13">✓ Success</text>
+  <text x="700" y="278" fill="#57606a" font-size="13">1m 45s</text>
+  <text x="850" y="278" fill="#57606a" font-size="12">1 hr ago</text>
+  <rect x="16" y="306" width="928" height="1" fill="#f0f0f0"/>
+  <!-- Run 4: failed -->
+  <rect x="16" y="307" width="928" height="56" fill="#fff8f8"/>
+  <circle cx="46" cy="335" r="12" fill="#cf222e"/>
+  <text x="46" y="340" fill="#fff" font-size="12" text-anchor="middle">✗</text>
+  <text x="72" y="329" fill="#0969da" font-size="14">Java CI with Maven</text>
+  <text x="72" y="349" fill="#57606a" font-size="12">wip: broken test commit · nandha1101 · develop</text>
+  <text x="550" y="335" fill="#cf222e" font-size="13">✗ Failure</text>
+  <text x="700" y="335" fill="#57606a" font-size="13">1m 02s</text>
+  <text x="850" y="335" fill="#57606a" font-size="12">3 hrs ago</text>
+  <rect x="16" y="363" width="928" height="1" fill="#f0f0f0"/>
+  <!-- Run 5 -->
+  <rect x="16" y="364" width="928" height="56" fill="#fff"/>
+  <circle cx="46" cy="392" r="12" fill="#1a7f37"/>
+  <text x="46" y="397" fill="#fff" font-size="12" text-anchor="middle">✓</text>
+  <text x="72" y="386" fill="#0969da" font-size="14">Nightly Security Scan</text>
+  <text x="72" y="406" fill="#57606a" font-size="12">Scheduled · main</text>
+  <text x="550" y="392" fill="#1a7f37" font-size="13">✓ Success</text>
+  <text x="700" y="392" fill="#57606a" font-size="13">4m 11s</text>
+  <text x="850" y="392" fill="#57606a" font-size="12">8 hrs ago</text>
+
+  <!-- Summary bar -->
+  <rect x="16" y="496" width="928" height="14" rx="7" fill="#e1e4e8"/>
+  <rect x="16" y="496" width="740" height="14" rx="7" fill="#1a7f37"/>
+  <text x="480" y="513" fill="#24292f" font-size="11" text-anchor="middle">4/5 workflows passing (80%)</text>
+</svg>
